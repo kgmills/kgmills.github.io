@@ -11,6 +11,7 @@ author_profile: true
 * Neural Information Processing Systems (NeurIPS)<br>
 
 ### Organizing Committee
+* Third Bridge on AI for Scholarly Communication (AI4SC @ AAAI-27)
 * Second Bridge on AI for Scholarly Communication (AI4SC @ AAAI-26)
 
 ## Peer Review

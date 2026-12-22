@@ -64,17 +64,6 @@ author_profile: true
 <table>
   <tr>
     <td style="width: 175px;">
-      <img src="/images/aedan_j_defrates.png" alt="Aedan J. DeFrates" style="width: 100%; max-width: 175px; height: auto;" />
-    </td>
-    <td>
-        Aedan J. DeFrates is a Computer Science SWE student at LSU pursuing his bachelor's degree with a minor in Mathematics. Aedan works under Dr. Mills on Graph Neural Network (GNN) research. His interest in this field developed while simultaneously studying Theory of Graphs and Artificial Intelligence, which sparked his curiosity about the connections between graph theory and AI.
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td style="width: 175px;">
       <img src="/images/damien_nguyen.png" alt="Damien Nguyen" style="width: 100%; max-width: 175px; height: auto;" />
     </td>
     <td>
@@ -95,6 +84,17 @@ author_profile: true
 </table>
 
 **Alumnus**
+
+<table>
+  <tr>
+    <td style="width: 175px;">
+      <img src="/images/aedan_j_defrates.png" alt="Aedan J. DeFrates" style="width: 100%; max-width: 175px; height: auto;" />
+    </td>
+    <td>
+        Aedan J. DeFrates is a Computer Science SWE student at LSU pursuing his bachelor's degree with a minor in Mathematics. Aedan works under Dr. Mills on Graph Neural Network (GNN) research. His interest in this field developed while simultaneously studying Theory of Graphs and Artificial Intelligence, which sparked his curiosity about the connections between graph theory and AI.
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
